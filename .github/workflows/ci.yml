@@ -149,7 +149,7 @@ jobs:
           path: web/coverage/web
       - name: Scan and wait for the quality gate
         if: env.SONAR_TOKEN != ''
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
       - name: Skipped
         if: env.SONAR_TOKEN == ''
         run: echo "SONAR_TOKEN is not set, so the SonarQube Cloud scan was skipped."
